@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merkara — From runway to 'I do' — and everywhere after.</title>
+  <meta name="description" content="Asia, beautifully arranged. Destination weddings in Thailand &amp; Vietnam, VIP airport limousine transfers across Thailand, Vietnam, Hong Kong &amp; UAE, corporate retreats, and personalised family &amp; honeymoon tours." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Merkara Home">
+        <span class="brand-text">
+          <span class="brand-name">merkara</span>
+          <span class="brand-sub">Asia, beautifully arranged</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link is-active">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="testimonials.html" class="nav-link">Testimonials</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+919163583538" class="btn btn-outline btn-sm header-call-btn" data-brand-phone aria-label="Call Us">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          Call Us
+        </a>
+        <a href="contact.html" class="btn btn-primary btn-sm">Plan With Us</a>
+        <button type="button" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-drawer" aria-label="Mobile Navigation">
+    <a href="index.html" class="nav-link is-active">Home</a>
+    <a href="services.html" class="nav-link">Services</a>
+    <a href="testimonials.html" class="nav-link">Testimonials</a>
+    <a href="blog.html" class="nav-link">Blog</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="tel:+919163583538" class="btn btn-outline" data-brand-phone style="margin-top:0.5rem;">Call Us</a>
+    <a href="contact.html" class="btn btn-primary">Request Consultation</a>
+  </nav>
+
+  <main>
+    <!-- Hero with 4-Vertical Quick Switcher -->
+    <section class="hero">
+      <div class="hero-backdrop">
+        <img id="hero-backdrop-img" src="assets/images/hero-wedding.jpg" alt="Cliffside destination wedding in Phuket, Thailand" />
+      </div>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow hero-animate">Thailand · Vietnam · Hong Kong · UAE</span>
+          <h1 class="hero-animate hero-animate-delay-1">Asia, beautifully arranged.</h1>
+          <p class="hero-tagline hero-animate hero-animate-delay-1">From runway to ‘I do’ — and everywhere after.</p>
+          <p class="lead hero-animate hero-animate-delay-2">
+            Whether you are hosting a cliffside wedding in Phuket, stepping off a long-haul flight in Dubai into a waiting Maybach, or uniting your leadership team in Da Nang—one dedicated concierge manages every arrival, suite, and milestone.
+          </p>
+          <div class="hero-cta-row hero-animate hero-animate-delay-3">
+            <a href="services.html" class="btn btn-gold">Explore All Services</a>
+            <a href="#concierge-matcher" class="btn btn-outline-light">Take the 30s Trip Matcher</a>
+          </div>
+          <div class="hero-trust-strip hero-animate hero-animate-delay-3">
+            <div class="trust-item">
+              <strong>120+</strong>
+              <span>Vetted Wedding Resorts</span>
+            </div>
+            <div class="trust-item">
+              <strong>8 Hubs</strong>
+              <span>Airport Limousine Desks</span>
+            </div>
+            <div class="trust-item">
+              <strong>24/7</strong>
+              <span>Live Flight &amp; Guest Concierge</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Concierge Switcher Card -->
+        <aside class="hero-concierge-card hero-animate hero-animate-delay-2" aria-label="Quick Service Explorer">
+          <div class="switcher-tabs" role="tablist">
+            <button type="button" class="switcher-tab is-active" data-hero-tab="weddings" role="tab" aria-selected="true">Destination Weddings</button>
+            <button type="button" class="switcher-tab" data-hero-tab="limousine" role="tab" aria-selected="false">Airport Limousine</button>
+            <button type="button" class="switcher-tab" data-hero-tab="corporate" role="tab" aria-selected="false">Corporate Tours</button>
+            <button type="button" class="switcher-tab" data-hero-tab="personalised" role="tab" aria-selected="false">Family &amp; Honeymoon</button>
+          </div>
+          <div id="hero-switcher-panel" class="switcher-panel"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Four Signature Services Overview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Our Four Pillars</span>
+            <h2>Curated for life’s defining arrivals</h2>
+          </div>
+          <a href="services.html" class="btn btn-outline">View Full Service Catalog &rarr;</a>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-media">
+              <img src="assets/images/hero-wedding.jpg" alt="Destination wedding in Thailand and Vietnam" loading="lazy" />
+              <span class="card-badge">Thailand &amp; Vietnam</span>
+            </div>
+            <div class="card-body">
+              <h3>Destination Weddings</h3>
+              <p>Complimentary specialist pairing, private villa buyouts, negotiated guest room blocks, airport fleet logistics, and custom couple RSVP hubs across Phuket, Koh Samui, Da Nang, and Phu Quoc.</p>
+              <div class="card-footer">
+                <span class="price-tag">Packages from <strong>$8,500</strong></span>
+                <a href="services.html#weddings" class="btn btn-primary btn-sm">Explore Weddings</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="assets/images/limousine-vip.jpg" alt="VIP airport limousine pickup in Dubai, Hong Kong, Thailand and Vietnam" loading="lazy" />
+              <span class="card-badge">TH · VN · HK · UAE</span>
+            </div>
+            <div class="card-body">
+              <h3>Limousine &amp; Airport VIP Pickups</h3>
+              <p>Real-time flight tracking, 90-minute complimentary tarmac/arrival buffer, name-board meet &amp; greet, and Mercedes-Maybach, S-Class, or Toyota Alphard chauffeurs.</p>
+              <div class="card-footer">
+                <span class="price-tag">Transfers from <strong>$95</strong></span>
+                <a href="services.html#limousine" class="btn btn-primary btn-sm">Estimate Transfer</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="assets/images/vietnam-corporate.jpg" alt="Corporate retreat gala dinner in Da Nang, Vietnam" loading="lazy" />
+              <span class="card-badge">Thailand &amp; Vietnam</span>
+            </div>
+            <div class="card-body">
+              <h3>Corporate &amp; MICE Tour Packages</h3>
+              <p>Leadership retreats, incentive travel, boardroom hospitality, and oceanfront gala evenings for 12 to 300+ delegates—unified under single-invoice corporate billing.</p>
+              <div class="card-footer">
+                <span class="price-tag">Turnkey <strong>MICE Desk</strong></span>
+                <a href="services.html#corporate" class="btn btn-primary btn-sm">Corporate Packages</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="assets/images/honeymoon-family.jpg" alt="Private infinity pool villa for honeymoon and family tours" loading="lazy" />
+              <span class="card-badge">Bespoke Private</span>
+            </div>
+            <div class="card-body">
+              <h3>Personalised Family &amp; Honeymoon Tours</h3>
+              <p>Multi-generational staffed villas with gentle pacing for elders and children, or secluded cliffside honeymoon sanctuaries with yacht charters and Dubai stopovers.</p>
+              <div class="card-footer">
+                <span class="price-tag">Custom <strong>7–14 Nights</strong></span>
+                <a href="services.html#personalised" class="btn btn-primary btn-sm">Tailor Your Trip</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destination Corridors -->
+    <section class="section section--seafoam">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Where We Operate</span>
+          <h2>Four iconic regions, one seamless standard</h2>
+          <p class="lead">On-ground specialist teams and vetted chauffeur fleets in every city—no third-party handoffs.</p>
+        </div>
+
+        <div class="grid-4">
+          <article class="corridor-card">
+            <img src="assets/images/hero-wedding.jpg" alt="Thailand coastal wedding and villas" loading="lazy" />
+            <div class="corridor-content">
+              <h3>Thailand</h3>
+              <p style="font-size:0.86rem; color:var(--text-on-dark-muted); margin-top:0.3rem;">Phuket · Koh Samui · Bangkok · Chiang Mai</p>
+              <div class="corridor-tags">
+                <span class="tag-pill">Weddings</span>
+                <span class="tag-pill">Limo BKK/HKT</span>
+                <span class="tag-pill">Corporate</span>
+                <span class="tag-pill">Family</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="corridor-card">
+            <img src="assets/images/vietnam-corporate.jpg" alt="Vietnam Da Nang and Hoi An" loading="lazy" />
+            <div class="corridor-content">
+              <h3>Vietnam</h3>
+              <p style="font-size:0.86rem; color:var(--text-on-dark-muted); margin-top:0.3rem;">Da Nang · Hoi An · Phu Quoc · Saigon · Hanoi</p>
+              <div class="corridor-tags">
+                <span class="tag-pill">Weddings</span>
+                <span class="tag-pill">Limo DAD/SGN</span>
+                <span class="tag-pill">Corporate</span>
+                <span class="tag-pill">Honeymoon</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="corridor-card">
+            <img src="assets/images/limousine-vip.jpg" alt="Hong Kong VIP executive limousine" loading="lazy" />
+            <div class="corridor-content">
+              <h3>Hong Kong</h3>
+              <p style="font-size:0.86rem; color:var(--text-on-dark-muted); margin-top:0.3rem;">HKG Airport · Central · Kowloon · Jet Terminal</p>
+              <div class="corridor-tags">
+                <span class="tag-pill">Airport VIP</span>
+                <span class="tag-pill">Alphard &amp; S-Class</span>
+                <span class="tag-pill">Hourly Standby</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="corridor-card">
+            <img src="assets/images/honeymoon-family.jpg" alt="UAE Dubai and Abu Dhabi luxury stopover" loading="lazy" />
+            <div class="corridor-content">
+              <h3>UAE</h3>
+              <p style="font-size:0.86rem; color:var(--text-on-dark-muted); margin-top:0.3rem;">Dubai (DXB / DWC) · Abu Dhabi (AUH)</p>
+              <div class="corridor-tags">
+                <span class="tag-pill">Maybach Pickup</span>
+                <span class="tag-pill">Marhaba VIP</span>
+                <span class="tag-pill">Honeymoon Stopover</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Style & Trip Matcher -->
+    <section id="concierge-matcher" class="section">
+      <div class="container">
+        <div id="trip-quiz-app" class="quiz-shell"></div>
+      </div>
+    </section>
+
+    <!-- Featured Testimonials -->
+    <section class="section section--emerald">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Client Stories</span>
+            <h2>Trusted by couples, families &amp; global executives</h2>
+          </div>
+          <a href="testimonials.html" class="btn btn-outline-light">Read All Reviews &rarr;</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="testimonial-card" style="color:var(--text-primary);">
+            <div class="stars">★★★★★</div>
+            <p class="quote-text">“Merkara managed our cliffside ceremony in Phuket for 95 guests and had private Mercedes vans waiting at the airport for every arrival.”</p>
+            <div class="client-meta">
+              <div><strong>Meera &amp; Aarav Kapoor</strong><span>Phuket, Thailand</span></div>
+              <span class="category-chip">Weddings</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card" style="color:var(--text-primary);">
+            <div class="stars">★★★★★</div>
+            <p class="quote-text">“Our board flies between Hong Kong, Dubai, and Bangkok weekly. Even a 2:00 AM delay still means a spotless S-Class waiting at customs.”</p>
+            <div class="client-meta">
+              <div><strong>Julian Vance</strong><span>Hong Kong &amp; Dubai</span></div>
+              <span class="category-chip">Limousine</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card" style="color:var(--text-primary);">
+            <div class="stars">★★★★★</div>
+            <p class="quote-text">“From Da Nang airport pickups to our lantern-lit ocean gala for 64 delegates, our leadership team called it our finest offsite ever.”</p>
+            <div class="client-meta">
+              <div><strong>Elena Rostova</strong><span>Da Nang, Vietnam</span></div>
+              <span class="category-chip">Corporate</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Journal Preview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">The Merkara Journal</span>
+            <h2>Insider playbooks before you fly</h2>
+          </div>
+          <a href="blog.html" class="btn btn-outline">Visit the Blog &rarr;</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-media">
+              <img src="assets/images/hero-wedding.jpg" alt="Phuket vs Da Nang wedding guide" loading="lazy" />
+              <span class="card-badge">Destination Weddings</span>
+            </div>
+            <div class="card-body">
+              <h4>Phuket vs. Da Nang: Choosing Your Coastal Wedding Backdrop</h4>
+              <p>Comparing dry-season light, cliffside villa buyouts, and direct guest flight connectivity.</p>
+              <div class="card-footer">
+                <span class="price-tag">6 min read</span>
+                <a href="blog.html" class="btn btn-outline btn-sm">Read Guide</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="assets/images/limousine-vip.jpg" alt="Airport VIP arrival guide" loading="lazy" />
+              <span class="card-badge">Executive Travel</span>
+            </div>
+            <div class="card-body">
+              <h4>The VIP Arrival Playbook: Bangkok, Hong Kong &amp; Dubai</h4>
+              <p>How live flight telemetry, fast-track escorts, and the right cabin class erase hub friction.</p>
+              <div class="card-footer">
+                <span class="price-tag">5 min read</span>
+                <a href="blog.html" class="btn btn-outline btn-sm">Read Guide</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="assets/images/vietnam-corporate.jpg" alt="Corporate retreat planning in Vietnam" loading="lazy" />
+              <span class="card-badge">Corporate &amp; MICE</span>
+            </div>
+            <div class="card-body">
+              <h4>Designing a 60-Person Executive Retreat in Vietnam Without Chaos</h4>
+              <p>Staggered airport dispatches, Hoi An cultural immersions, and single-invoice billing.</p>
+              <div class="card-footer">
+                <span class="price-tag">4 min read</span>
+                <a href="blog.html" class="btn btn-outline btn-sm">Read Guide</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" style="margin-bottom:1rem;">
+            <span class="brand-text">
+              <span class="brand-name brand-name--light">merkara</span>
+              <span class="brand-sub" style="color:var(--text-on-dark-muted);">Asia, beautifully arranged</span>
+            </span>
+          </a>
+          <p style="color:var(--btn-amber); font-family:var(--font-display); font-weight:500; font-size:1.05rem; margin-bottom:0.55rem;">
+            From runway to ‘I do’ — and everywhere after.
+          </p>
+          <p style="color:var(--text-on-dark-muted); font-size:0.9rem; max-width:34ch;">
+            Destination weddings, airport VIP chauffeur fleets, corporate MICE retreats, and bespoke family &amp; honeymoon journeys across Thailand, Vietnam, Hong Kong, and the UAE.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#weddings">Destination Weddings (TH &amp; VN)</a></li>
+            <li><a href="services.html#limousine">Airport Limousine (TH · VN · HK · UAE)</a></li>
+            <li><a href="services.html#corporate">Corporate Tour Packages</a></li>
+            <li><a href="services.html#personalised">Family &amp; Honeymoon Tours</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">All Services</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="blog.html">Journal / Blog</a></li>
+            <li><a href="contact.html">Contact Concierge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">24/7 Concierge Desk</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:aditya2002sjv@gmail.com" data-brand-email="text">aditya2002sjv@gmail.com</a></li>
+            <li><a href="tel:+919163583538" data-brand-phone>Call: <span data-brand-phone-text>+91 91635 83538</span></a></li>
+            <li><a href="https://wa.me/919163583538" target="_blank" rel="noopener" data-brand-whatsapp>WhatsApp Concierge</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Merkara. Asia, beautifully arranged.</span>
+        <span>Bangkok · Da Nang · Hong Kong · Dubai</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
